@@ -1,0 +1,71 @@
+{
+  "personalInfo": {
+    "name": "Obiefule Declan",
+    "role": "Future IT Professional",
+    "tagline": "Building responsive, data-driven web experiences.",
+    "email": "sochima.obiefule@lorma.edu",
+    "github": "https://github.com/sochimaobiefule-ship-it/Portfolio"
+  },
+  "skills": [
+    {
+      "category": "Languages",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Java"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "GitHub",
+        "Figma",
+        "VS Code"
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "items": [
+        "Problem Solving",
+        "Teamwork",
+        "Communication",
+        "Time Management"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Student Registry",
+      "description": "A simple programming project that stores student information using basic programming concepts.",
+      "image": "studentregistry.png",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "API",
+        "Vue"
+      ],
+      "link": "https://github.com/sochimaobiefule-ship-it/Portfolio"
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "title": "Best Dancer",
+      "issuer": "SHCC",
+      "date": "2025",
+      "description": "Selected as the best dancer of the graduating set of set 2k25."
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "title": "Web Development 1",
+      "institution": "Lorma Colleges",
+      "period": "2025 - Present",
+      "description": "Studying core front-end technologies, including semantic HTML, responsive CSS design, and JavaScript DOM manipulation."
+    }
+  ]
+}
