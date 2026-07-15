@@ -271,7 +271,7 @@ p {
 .projects-grid {
     display: grid;
     gap: 2rem;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Auto-responsive wrapping */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /
 }
 
 .skill-category,
