@@ -69,7 +69,6 @@ h1, h2, h3, h4, h5, h6, .logo, #hero-name {
         opacity: 0;
         transform: translateY(16px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
@@ -115,6 +114,7 @@ nav {
     max-width: 1200px;
     margin: 0 auto;
     position: relative;
+    padding: 1rem 1.5rem;
 }
 
 .logo {
@@ -211,7 +211,7 @@ p {
     font-size: 1.05rem;
 }
 
-#hero {
+#home {
     display: grid;
     grid-template-columns: 1fr;
     gap: 2.5rem;
@@ -402,22 +402,12 @@ p {
     border-radius: 50%;
 }
 
-.timeline-header {
-    display: flex;
-    justify-content: space-between; 
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 0.75rem;
-    border-bottom: 1px dashed var(--border-color);
-    padding-bottom: 0.5rem;
-}
-
 form {
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
     max-width: 100%; 
+    margin-top: 2rem;
 }
 
 input,
@@ -496,7 +486,7 @@ footer {
         color: #7c6f64; 
     }
 
-    #hero {
+    #home {
         grid-template-columns: 1.2fr 0.8fr; 
         gap: 4rem;
     }
